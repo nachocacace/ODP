@@ -89,3 +89,8 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Nada se ofrece sin revisar.** Skills: `escanear` corre SkillSpector y solo pasa lo que da SAFE. Programas, voces y descargas: `control` y `ofrecer --programa`. Lo ofrecido antes sin control, revisarlo o retirarlo.
 - **El mismo método para todo.** `pedir --sin-codigo` para lo que no es programar, y lo propio de cada proyecto en `propio/`.
 - **Sale Inkworks.** No se usa ni se ofrece. Si quedó la carpeta, no la borres sin preguntar.
+
+## 10.1 (29/12/2026)
+
+- **Lo que pedís se ve enseguida como proyecto,** antes de tener el plan: `proyecto --titulo "..." --objetivo "..."`. **Ahora:** si algún pedido en curso no está en Proyectos, anotalo así.
+- **Todo queda adentro de su proyecto.** `ahora` pide `--modulo`, o `--suelta` si no es de ninguno. En la lista se ve qué se está haciendo en cada uno. **Ahora:** cambiá la regla de la memoria por la nueva (`regla`).
