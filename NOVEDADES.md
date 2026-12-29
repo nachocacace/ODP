@@ -1,0 +1,91 @@
+# Novedades de la oficina
+
+Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo las que le faltan.
+
+## 1 (29/12/2026)
+
+- Primera versión de la plantilla: cada proyecto tiene su copia, y lo suyo está en PROYECTO.md.
+
+## 2 (29/12/2026)
+
+- El dibujo se puede ver desde cualquier lado como artefacto privado, uno por proyecto, con `node oficina/foto.mjs`. Solo si la persona lo pide.
+- Antes de publicar, `node oficina/oficina.mjs revisar` dice si la libreta lo permite.
+
+## 3 (29/12/2026)
+
+- Publicado como artefacto, el dibujo cambia solo mientras se trabaja. La libreta dice qué mandar en cada paso, antes de lanzar cada agente.
+- `agente entra` y `agente sale` anotan quién trabaja donde ningún programa lo anota solo.
+- En la computadora no cambia nada: ahí ya era en vivo.
+
+## 4 (29/12/2026)
+
+- Los informes se abren desde Investigación: `--informe https://...` al anotar, o `informe I3 --informe https://...` después.
+- `agente entra investigador --para "..."` muestra qué se está investigando.
+- Un hilo aparte anota con `oficina/aparte.mjs`, sin tocar la libreta. El supervisor lo suma con `recoger`.
+- En un proyecto de la app: el chat principal pasa todo pedido de trabajo al hilo de la oficina. La regla está en EMPEZAR.md, parte 1.
+
+## 5 (29/12/2026)
+
+- Cada pedido se anota con cómo se comprueba: `pedir ... --comprobar "a; b"`, antes de programar. `ver` y `ronda abrir` muestran los puntos.
+- En la ronda, simulación e inspección anotan qué vieron en cada punto con `--vistos`. Si queda un punto sin mirar, no cierra como bien. `parte` muestra lo que se vio.
+- Los incisos anteriores, sin puntos, siguen andando igual.
+- Simulación, inspección y seguridad devuelven un resultado por punto, con la prueba. Cada puesto tiene su `effort`.
+
+## 6 (29/12/2026)
+
+- Cuando la persona vuelve y no pide nada concreto, se le cuenta lo nuevo: `node oficina/resumen.mjs` dice qué cambió desde el último resumen. Después se anota con `--dado`.
+- La regla del chat principal cambió: volvé a dejarla como dice EMPEZAR.md, parte 1, paso 5.
+- En Ahora se ve de un vistazo qué está hecho, qué está en marcha y qué falta, y en qué paso va cada trabajo. Si el dibujo está publicado como artefacto, volvé a publicar la página, `node oficina/foto.mjs`, sobre el mismo.
+- El dibujo muestra las últimas novedades, y la libreta avisa si quedó algo sin mandar.
+
+## 7 (29/12/2026)
+
+- **Repartir mejor.** `reparto` muestra la guía de qué va a cada puesto y lo aprendido; hay que leerla antes de `pedir`. Sonnet por defecto. Opus lleva motivo: `--dificil "cuentas: por qué"`. Que sea lógica no alcanza.
+- Analizar es de Investigación: `pedir ... --investigar`. No ocupa lugar de programador.
+- **Al actualizar:** los incisos en espera marcados difíciles sin motivo pasan solos a programador. Los que sean analizar, pasalos vos: `puesto T1.1 investigador`.
+- **Paralelo.** La libreta avisa cuando hay lugar para otro programador y qué puede empezar. `tiempos` muestra dónde se va el tiempo.
+- **Skills.** `hecho` y `ronda control` no cierran sin `--skill` o `--sin-skill "...: por qué"`. `pedir --pantalla` suma la guía de diseño.
+- **Lecciones.** `leccion --quien supervisor|simulador|inspector|seguridad` anota lo que salió mal, `lecciones` las muestra y `ronda abrir` las pasa a los que revisan. Las generales vienen en `oficina/lecciones.md`.
+- `examen` anota cuánto encontró un revisor en una prueba con errores escondidos. Solo si cambian los que revisan o se les escapó un error real.
+- En el dibujo: lo que hizo cada uno queda dentro de su cuadro, lo que se hace ahora tiene un circulito que gira, se ve cuántos trabajan a la vez y qué skill llevó cada tarea. Volvé a publicar la página, `node oficina/foto.mjs`, sobre el mismo artefacto.
+
+## 8 (29/12/2026)
+
+- **Los skills vienen completos, en `skills/`, y se usan de verdad.** Cada agente los abre con `abrir NOMBRE --quien PUESTO --incisos T1.1`, que muestra el texto entero y lo anota. Sin abrirlo no se cierra, salvo que se diga por qué. `guias/` ya no se usa.
+- **Pantallas con receta.** `pedir --pantalla` lleva el skill `interfaces`, fotos con `oficina/fotos.mjs` y la `mirada` de inspección. Sin eso no se publica. Si el título habla de una pantalla, `pedir` exige `--pantalla` o `--sin-pantalla "por qué"`. Las fotos tienen que ser posteriores al último `empezar`. Los incisos de pantalla ya anotados sin `--pantalla`, si siguen en espera: `puesto T1.1 programador --pantalla`.
+- **Nada nuevo de afuera entra sin control:** skill, plugin o paquete. Skills con SkillSpector, leyendo cada aviso grave. Se anota con `control` y se lista con `controles`. Está en AGENTS.md, sección 5.
+- **Que no salga ningún dato.** `hecho`, `control` y `ronda control seguridad` piden `--sale`. Lo que manda algo afuera lleva ronda de seguridad y se anota con `salida`; si queda frenado, no se publica. `oficina/fugas.mjs` ayuda a encontrarlo. En los trabajos que ya estaban abiertos se pide al cerrar cada inciso, o antes de publicar con `declarar T1.1 --sale`. Solo "nada" cuenta como nada.
+- **Vigilancia de la app,** con `vigilar`: usuarios, entradas, intentos fallidos, permisos y descargas. Hay que proponérsela a la persona, como dice EMPEZAR.md, parte 7. No se programa sin su sí.
+- **lemo-opuscar ya no se usa** y `claude-security` tampoco: va la revisión propia, `cuidar-datos`. El motivo está en EMPEZAR.md, parte 6.
+- **Ficha y huella de cada skill.** `skills` las muestra y la libreta las compara sola en cada paso. Al actualizar: `skills sellar --porque "zip nuevo"`. `control mirar` dice si uno nuevo cambió.
+- Lo que es de Opus no lo toma Sonnet sin cambiarlo de `puesto`. `descartar` saca un inciso, solo con el sí de la persona.
+- El dibujo muestra los controles en Equipo y, en cada pantalla, qué vio inspección. Volvé a publicar la página sobre el mismo artefacto.
+
+## 9 (29/12/2026)
+
+- **Preguntas que se contestan con "sí".** `preguntar` pide `--recomiendo` y acepta una sola por vez. Con `--modulo`, ese módulo no arranca hasta anotar qué confirmó la persona: `respondido --modulo "..." --entendido "..."`. Los datos los busca el agente. Las ideas vienen de grill-me, de Matt Pocock, escritas de nuevo.
+- **La oficina ofrece skills.** Con `ofrecer`, de a uno y ya revisado por Seguridad. Con el sí: `propuesta P1 aceptada` y después `instalado P1`.
+- **Resumen para bajar.** Botón en Análisis, o `node oficina/informe.mjs`. Lleva tareas, tiempos, pruebas, errores, las veces que la libreta dijo que no y los skills, separando lo comprobado de lo anotado. El artefacto tiene que declarar también `downloads` (EMPEZAR.md, parte 4). Sumá los nombres de clientes y personas con `reservado`.
+- `hecho` y `ronda control` piden `--sirvio`: qué cambió en el trabajo gracias a cada skill abierto.
+- **Pantallas serias, de planta.** La receta cambió: nada infantil. La vista general, en 3D sobrio; lo de todos los días, en plano técnico. Hay un ejemplo de cada una en `skills/interfaces/ejemplos`. Lo ya hecho no se rehace solo: proponelo.
+- **Actualizar con una frase.** "Actualizá la oficina": EMPEZAR.md, parte 9. Con `actualizar.mjs`, que controla el zip, guarda la versión anterior y no toca los trabajos. Se mira una vez por día si hay versión nueva, solo si hay un origen anotado.
+- **Más rápida.** Hasta tres programadores a la vez, en módulos distintos y en segundo plano. Los controles largos se anotan con `largo` y no frenan. Durante el trabajo se prueba lo tocado; el control completo, una vez, sobre un commit fijo. Antes, mirar la máquina: anotá en PROYECTO.md qué hora y qué piezas pide.
+- **Versiones a la vista.** El zip lleva su número en el nombre y el dibujo muestra la versión instalada. Decile a la persona el número al terminar de actualizar.
+- **Claves, nunca.** Nadie las abre, busca ni copia. La libreta rechaza lo que tenga forma de clave y `fugas.mjs` no abre archivos de claves: solo dice dónde hay un problema.
+- **Sale supply-chain-risk-auditor,** porque manda afuera nombres de paquetes. Lo reemplaza `node oficina/paquetes.mjs CARPETA --desde COMMIT`, que solo lee archivos de acá. No sabe de fallas conocidas: decilo.
+
+## 10 (29/12/2026)
+
+- **Se actualiza sola.** `turno`, al empezar, trae la versión nueva del origen anotado, la controla y la pone. Si falla, vuelve la de antes. Un skill nuevo o cambiado siempre se pregunta.
+- **Nada con nombres ni mails sale al dibujo.** Se publica solo lo de una lista fija, tapado. **Ahora:** corré `node oficina/foto.mjs --limpiar`, seguí lo que dice, y avisale a la persona que las versiones viejas de la página pueden conservar algo.
+- **Todo se ve en la oficina.** `ahora` y `listo` para lo suelto, `antes` para lo hecho antes de instalar, `mostrar` para propuestas con dibujo, `publicado T1.2` de a partes, `lista` como única lista. **Ahora:** pasá las propuestas que quedaron en el chat y lo ya hecho.
+- **Los botones llegan al chat.** Aceptar, Cambiar algo, Rechazar y Pedir algo. **Ahora:** declarar también `comments` en el artefacto (EMPEZAR.md, parte 4) y publicar la página.
+- **Un solo artefacto por proyecto: la oficina.** Pantallas y propuestas se abren adentro, a pantalla completa. **Ahora:** fijala primero en la lista. Los otros artefactos no se borran sin preguntar.
+- **Contestar corto.** Hasta 40 palabras, sin hablar de modelos ni comandos.
+- **El chat entiende solo.** **Ahora:** poné `node oficina/oficina.mjs regla` en el índice de la memoria del proyecto (EMPEZAR.md, parte 1, punto 5).
+- **Opus, solo con motivo.** Como mucho uno de cada tres; si no, `--igual`. El dibujo muestra modelo, motivo y tiempo de trabajo sin la espera.
+- **Resultados que se entienden.** `ronda control` pide `--probo`, `--paso` y `--quedo`, en lugar de `--detalle`.
+- **webapp-testing es obligatorio al probar pantallas.** `usados` dice qué skill se abrió en cada tarea.
+- **Nada se ofrece sin revisar.** Skills: `escanear` corre SkillSpector y solo pasa lo que da SAFE. Programas, voces y descargas: `control` y `ofrecer --programa`. Lo ofrecido antes sin control, revisarlo o retirarlo.
+- **El mismo método para todo.** `pedir --sin-codigo` para lo que no es programar, y lo propio de cada proyecto en `propio/`.
+- **Sale Inkworks.** No se usa ni se ofrece. Si quedó la carpeta, no la borres sin preguntar.
