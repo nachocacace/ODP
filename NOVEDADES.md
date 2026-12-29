@@ -94,3 +94,7 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 
 - **Lo que pedís se ve enseguida como proyecto,** antes de tener el plan: `proyecto --titulo "..." --objetivo "..."`. **Ahora:** si algún pedido en curso no está en Proyectos, anotalo así.
 - **Todo queda adentro de su proyecto.** `ahora` pide `--modulo`, o `--suelta` si no es de ninguno. En la lista se ve qué se está haciendo en cada uno. **Ahora:** cambiá la regla de la memoria por la nueva (`regla`).
+
+## 10.2 (29/12/2026)
+
+- **El resumen para bajar tapa el nombre del proyecto y los de personas,** también al empezar la frase o en minúscula, y ya no tapa palabras comunes ni siglas. **Ahora:** nada que hacer. Si alguien va a compartir un resumen, leerlo antes: el filtro puede dejar pasar alguno.
