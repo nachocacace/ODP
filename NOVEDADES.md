@@ -74,7 +74,7 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Claves, nunca.** Nadie las abre, busca ni copia. La libreta rechaza lo que tenga forma de clave y `fugas.mjs` no abre archivos de claves: solo dice dónde hay un problema.
 - **Sale supply-chain-risk-auditor,** porque manda afuera nombres de paquetes. Lo reemplaza `node oficina/paquetes.mjs CARPETA --desde COMMIT`, que solo lee archivos de acá. No sabe de fallas conocidas: decilo.
 
-## 10 (29/12/2026)
+## 10 (1.10, 29/12/2026)
 
 - **Se actualiza sola.** `turno`, al empezar, trae la versión nueva del origen anotado, la controla y la pone. Si falla, vuelve la de antes. Un skill nuevo o cambiado siempre se pregunta.
 - **Nada con nombres ni mails sale al dibujo.** Se publica solo lo de una lista fija, tapado. **Ahora:** corré `node oficina/foto.mjs --limpiar`, seguí lo que dice, y avisale a la persona que las versiones viejas de la página pueden conservar algo.
@@ -98,3 +98,21 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 ## 10.2 (29/12/2026)
 
 - **El resumen para bajar tapa el nombre del proyecto y los de personas,** también al empezar la frase o en minúscula, y ya no tapa palabras comunes ni siglas. **Ahora:** nada que hacer. Si alguien va a compartir un resumen, leerlo antes: el filtro puede dejar pasar alguno.
+
+## 11 (1.11, 29/12/2026)
+
+- **El proyecto se ve como árbol:** tarea grande, tarea chica y pasos. `pedir` pide `--tarea` y `--tareas`.
+- **Lo que ya hay manda.** Antes de una pantalla se anota el formato, y toda propuesta dice qué cambia. **Ahora:** mirá las pantallas y anotalo con `formato`.
+- **Aprende de vos.** Lo que corregís (`corrige`) y cada error se leen antes de la tarea parecida.
+- **Todo pasa por la oficina.** Se anota antes de bajar (`bajar`), lo averiguado se guarda (`saber`) y cada agente recibe un paquete. **Ahora:** `config --codigo CARPETA` si hay código, y cambiá la regla de la memoria (`regla`). La oficina también se actualiza durante trabajos largos.
+- **Menos Opus.** Programa Sonnet; Opus solo si se traba o hay una causa concreta. Se anota lo que usa cada agente (`gasto`).
+- **Hasta tres tareas a la vez,** también del mismo proyecto, si no tocan los mismos archivos.
+- **Aceptar se nota.** Al tocarlo, la propuesta sale de pendientes en el momento. Se puede cerrar y contestar después. **Ahora:** al llegar "Desde la oficina", anotalo primero y mandá el dibujo antes de seguir.
+- **La versión nueva se pone sola aunque siempre haya trabajo:** espera media hora como mucho. Lo que se ve es el nombre (1.11); el número para comparar sigue siendo 11.
+- **Esperas claras:** espera tu sí, espera otra tarea o se resolvió en otra. **Ahora:** pasá a `espera` o `resuelto` lo que diga trabado y no lo esté.
+- **Probar antes de publicar,** también lo que hizo otro hilo (`probada`).
+- **Configuración:** vos elegís ritmo, tareas a la vez y consumo. **Ahora:** preguntá el ritmo una vez (`config`).
+- **Mapa claro.** Cada agente muestra si trabaja, piensa, espera o está libre, y en qué proyecto. Se fue el cartel "Preguntarle en qué está": ahora lo dice sola, y desde cuándo. **Ahora:** cerrá cada turno con `pausa --espera "..."` o `pausa --nada`.
+- **Propuestas a la vista, de cualquier hilo.** Cada propuesta se abre con "Ver propuesta" dentro de la oficina. **Ahora:** fijá la oficina con `pin_artifact`, comprobalo y anotalo con `foto.mjs --fijada`; después `repaso --mire "..."` para lo que quedó suelto.
+- **Silencio en el chat y resolutivo.** Ahí solo se contesta lo que la persona pide; lo demás se ve en la oficina. Vale para todos los hilos. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto del proyecto, con `message_thread`, una sola vez.
+- **Pocos proyectos grandes.** Una versión o entrega es un proyecto, y lo que trae son sus tareas grandes. **Ahora:** ordená los proyectos con `mover`.

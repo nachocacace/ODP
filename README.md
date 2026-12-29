@@ -2,7 +2,7 @@
 
 Un equipo de agentes que trabaja por vos adentro de Claude: programa, investiga, diseña y escribe. Vos pedís; ellos lo hacen, lo prueban y te muestran.
 
-Anda en Windows, Mac, Linux o el celular. No se instala nada en tu computadora.
+Anda desde cualquier aparato. No se instala nada.
 
 ## Empezar
 
@@ -18,6 +18,7 @@ Listo. Te da el enlace a tu oficina, un dibujo en vivo y privado.
 
 - **Pedí** con tus palabras, en el chat o con el botón **Pedir algo**.
 - **Mirá** en el dibujo qué se hace, qué se terminó y las propuestas: aceptar, cambiar o rechazar.
+- **Configuración:** elegís si trabaja seguido o solo cuando pedís, cuántas tareas a la vez y cuánto gasta.
 - **Actualizar:** si le decís de qué repositorio salen las versiones, se actualiza sola.
 
 ## Cuidado de tus datos
