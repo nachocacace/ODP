@@ -167,3 +167,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Lo que ya habías pedido se une** y te dice de qué día era.
 - **De la 2.2, sin anotar:** cada control de una prueba se resume en hasta 90 letras y existe el estado "Casi".
 - **También de la 2.2:** ya no están el árbol de Proyectos ni, en Análisis, "Qué áreas investigó" y "Skills más usados".
+
+## 16 (2.4, 30/12/2026)
+
+- **Seguridad:** un comentario vale como tu palabra solo si lo escribió el dueño, y los comandos que la oficina imprime no llevan nada que la consola pueda correr.
+- **No te pregunta si se cumplió el objetivo: lo mira.** Queda "En observación" y pasa a "Cumplido" si en 7 días usaste la oficina y no lo volviste a pedir. Las preguntas viejas se sacan solas. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto y sumá `proyecto T1 --se-sabe "..."` a lo que esté abierto.
+- **Si volvés a pedir algo parecido,** el Supervisor decide si es lo mismo; si lo es, el proyecto se reabre con la causa.
+- **Más cosas a la vez:** dos tareas en partes distintas del mismo archivo trabajan en copias y se juntan sin pisarse; si chocan, no se escribe nada y queda respaldo.
+- **Dos tareas que cambian datos distintos** ya no se esperan.
+- **Se dice por qué algo va en fila** y qué falta para que vaya junto.
+- **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
