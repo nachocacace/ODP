@@ -178,6 +178,11 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 21 (2.9, 30/12/2026)
+
+- **Gasta menos al esperar:** tras tres despertadas sin nada para hacer, pasa a cada 4 horas; con trabajo, vuelve a cada hora.
+- **Mide cuánto gasta cada vuelta** del chat y propone uno nuevo antes de que se ponga caro.
+
 ## 20 (2.8, 30/12/2026)
 
 - **No se queda dormida:** al terminar de contestar, el chat se dormía aunque hubiera tareas. Ahora se despierta sola cada hora y sigue. **Ahora:** `turno` pide el despertador; si la persona ya pidió que no te quedes quieta, ese es su sí.
