@@ -157,3 +157,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Un HTML con varias pestañas o secciones de golpe se frena,** también en documentos y desde otros hilos.
 - **Cada parte aprobada ya se puede programar, probar y publicar sola.**
 - **`boceto` mide el formato igual que `mostrar`,** y cambiar el título de un proyecto pide también su título corto (`proyecto T1 --titulo "..." --corto "..."`).
+
+## 15 (2.3, 30/12/2026)
+
+- **Antes de publicar la página nueva, declarar seis capacidades** (la declaración reemplaza a la anterior): `{"db": {"rules": [{"path": "", "read": "view", "write": "admin"}, {"path": "buzon", "read": "owner", "write": "owner"}]}, "downloads": true, "comments": {}, "dictation": {}, "assets": {}, "sample": {}}`. **Ahora:** `declare_capabilities` primero y recién después publicar encima; mandale además la regla nueva (`regla`) a cada hilo abierto.
+- **Lo que mandás desde la oficina queda guardado sin pedir permiso,** con archivos y dictado, y se lee en cada turno. Si Claude está quieto, "Avisarle ahora". Un pedido nuevo lo toma un supervisor limpio.
+- **La configuración que cambiás en la página vale desde la próxima tarea.**
+- **Consumo a la vista:** gasto por modelo y tiempo por área, un solo aviso, y un tope por tarea cuando hay 5 parecidas.
+- **Lo que ya habías pedido se une** y te dice de qué día era.
+- **De la 2.2, sin anotar:** cada control de una prueba se resume en hasta 90 letras y existe el estado "Casi".
+- **También de la 2.2:** ya no están el árbol de Proyectos ni, en Análisis, "Qué áreas investigó" y "Skills más usados".
