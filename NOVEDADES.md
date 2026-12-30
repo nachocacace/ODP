@@ -178,6 +178,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 24 (2.12, 30/12/2026)
+
+- **Memoria del código:** cada tarea recibe lo que ya existe y se parece, para usarlo y no hacer otro casi igual. `codigo buscar "..."` y `codigo --repetido`. **Ahora:** corré una vez `codigo --carpeta RUTA_DEL_REPO`. No instala nada, no manda nada afuera y no gasta.
+- **El código, por dentro:** en Proyectos, un dibujo de las partes y cómo se conectan; al tocar una, qué tiene adentro. También lo repetido, para unir.
+- **Reglas aprendidas más cortas:** `turno` dice cuáles repiten lo mismo, cuáles son largas y cuáles nunca hicieron falta (`juntar`, `archivar`).
+- **Recuerda lo que rechazaste:** va en cada tarea parecida y se ve en Memoria.
+
 ## 23 (2.11, 30/12/2026)
 
 - **Menos pruebas fallidas:** quien programa prueba cada punto y cuenta qué vio (`hecho ... --probe "1=...; 2=..."`) antes de la prueba grande. **Ahora:** pasales la regla nueva a los agentes que lances.
