@@ -142,3 +142,18 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Cuánto cuesta dibujar.** **Ahora:** anotá `gasto P1 --modelo ... --tokens N` después de cada boceto y corrección.
 - **Tus palabras, tal cual.** Lo que decís llega al Supervisor como lo dijiste, y averiguar es de Investigación. **Ahora:** guardalo con `dicho "..."` o `pedir ... --dicho "..."`.
 - **Orden en los archivos.** Un solo artefacto, la oficina, y en el proyecto solo lo terminado. **Ahora:** corré `repaso-archivos`, mirá los artefactos y hacé una sola pregunta.
+
+## 14 (2.2, 30/12/2026)
+
+- **Tus correcciones no se olvidan más.** Antes se repasaban solo las últimas cinco. Vuelven también las viejas. **Ahora:** mandale la regla nueva (`regla`) y las correcciones que da `turno` a cada hilo abierto, con `message_thread`.
+- **Tu formato se mide.** Un dibujo que cambia colores, letra, botones u orden sin que lo pidas no se muestra. **Ahora:** guardá una pantalla que la persona ya aprobó: `formato --base pantalla.html`. Si no hay ninguna, la primera que acepte queda sola.
+- **Si corregís lo mismo dos veces, frena** hasta decir qué control faltó.
+- **Mismo trabajo con otro tema, una sola base.** Lo que aceptás le llega a todos los temas. **Ahora:** si `turno` avisa dos bases, hacé esa única pregunta.
+- **Cuánto falta** en lo que está en marcha, cuando hay casos para calcularlo.
+- **No te vuelve a mandar lo que ya contestaste,** ni dos propuestas del mismo módulo: lo nuevo se suma a la abierta. Cada control de la prueba se lee en un renglón, y "casi" no publica.
+- **Análisis por día, semana o mes,** con el calendario del mes.
+- **Una propuesta grande se muestra por partes.** Cada pestaña o sección se mira con "Está bien" o "Cambiar esto", y el completo llega al final. **Ahora:** lo que hoy esté como un dibujo grande abierto se vuelve a mostrar por partes, sin rehacerlo: `partes P5 --lista "..."`, cortarlo en un archivo por parte y `mostrar P5 --partes carpeta/`.
+- **Se corrige solo lo marcado.** Las partes que dijiste que están bien quedan iguales; para tocarlas hay que preguntarte.
+- **Un HTML con varias pestañas o secciones de golpe se frena,** también en documentos y desde otros hilos.
+- **Cada parte aprobada ya se puede programar, probar y publicar sola.**
+- **`boceto` mide el formato igual que `mostrar`,** y cambiar el título de un proyecto pide también su título corto (`proyecto T1 --titulo "..." --corto "..."`).
