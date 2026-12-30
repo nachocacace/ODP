@@ -178,6 +178,15 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 20 (2.8, 30/12/2026)
+
+- **No se queda dormida:** al terminar de contestar, el chat se dormía aunque hubiera tareas. Ahora se despierta sola cada hora y sigue. **Ahora:** `turno` pide el despertador; si la persona ya pidió que no te quedes quieta, ese es su sí.
+- **Sin tareas, busca o pide:** no cierra callada; deja una pregunta con opciones para seguir.
+- **Lo que quedó colgado** más de una hora se vuelve a lanzar.
+- **El día, por horario,** en Análisis: una barra por agente con las horas que trabajó; al tocarla, qué hizo.
+- **Avisa el gasto antes de pasarse,** no después.
+- **La oficina dice si está dormida** y cuántas tareas faltan.
+
 ## 19 (2.7, 30/12/2026)
 
 - **El Supervisor, por dentro:** al tocarlo ves a quién le dio cada tarea, su plan (ahora, después, te espera) y cómo reparte.
