@@ -178,6 +178,21 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 18 (2.6, 30/12/2026)
+
+- **Lo que pedís arranca solo.** El turno no cierra con pedidos sin tomar o tareas listas. **Ahora:** corré `turno` y empezá lo que liste.
+- **En marcha de verdad.** Cuenta lo que se investiga, lo hecho que falta probar y lo que hace otro hilo (`otrohilo T1.2 --hilo nombre`; al terminar, `--listo`).
+- **El Supervisor es un chat:** enviar, adjuntar y audio. La foto mandada se ve. **Ahora:** a cada mensaje, `contestar M3 --texto "..."`.
+- **"Espera tu sí" siempre trae sus botones.** Lo que solo podés hacer vos sale como "Te toca": pasos, Copiar y Listo (`tetoca`). Las instrucciones no se dibujan más.
+- **Partes distintas, en paralelo:** hasta tres programadores juntos. **Ahora:** a las tareas sin `--toca`, decíselo y empezalas.
+- **Lo hecho se prueba solo** y el control avisa textos encimados.
+- **Trabada, solo si no hay otra.** Antes se prueba con Opus y por dos caminos. La razón se lee entera.
+- **Consumo con el Supervisor adentro** (`medi`, una vez por día) y sin precios.
+- **Reglas más cortas:** se lee un cuarto menos. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto.
+- **Investigar es comparar:** skills y programas, tres opciones con fuente (`investigacion --tipo opciones`).
+- Un pedido cortado a la mitad ya no se pierde, y repetir un cambio no lo duplica.
+- Dos proyectos del mismo módulo se juntan solos.
+
 ## 17 (2.5, 30/12/2026)
 
 - **No frena sola.** Si una tarea se traba o espera, sigue con la siguiente. Con ritmo seguido no cierra el turno si queda algo para empezar; si el turno se acaba, deja un aviso para seguir.
