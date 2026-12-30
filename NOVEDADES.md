@@ -178,6 +178,15 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 23 (2.11, 30/12/2026)
+
+- **Menos pruebas fallidas:** quien programa prueba cada punto y cuenta qué vio (`hecho ... --probe "1=...; 2=..."`) antes de la prueba grande. **Ahora:** pasales la regla nueva a los agentes que lances.
+- **El día, por horario, más claro:** barras más anchas y, abajo, cada tarea con su inicio y su fin; al tocarla, qué se hizo.
+- **Los artefactos del proyecto, adentro de la oficina:** en Proyectos se abren y se vuelve, sin salir al chat. **Ahora:** anotá los que ya tenga el proyecto con `entregable --tipo artefacto --enlace ...`.
+- **Una oficina quieta también se actualiza:** al despertarse mira si hay versión nueva. Antes esperaba a que alguien le escribiera.
+- **Investigación, una vez por día** con ritmo seguido: una sola cosa, elegida para el proyecto. Se ve a qué hora trabajó y qué encontró.
+- `ficha T1.1,T1.2` muestra tareas enteras: antes no existía y fallaba.
+
 ## 22 (2.10, 30/12/2026)
 
 - **El chat de la oficina contesta y arranca.** Al tocar Enviar o aceptar algo, la página dice "Recibido" al instante y despierta al Supervisor sola. Si no se pudo, lo dice ahí y deja el botón. La primera vez puede pedir un permiso. **Ahora:** contestá cada mensaje en una línea antes de repartir.
