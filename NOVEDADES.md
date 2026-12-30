@@ -116,3 +116,17 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Propuestas a la vista, de cualquier hilo.** Cada propuesta se abre con "Ver propuesta" dentro de la oficina. **Ahora:** fijá la oficina con `pin_artifact`, comprobalo y anotalo con `foto.mjs --fijada`; después `repaso --mire "..."` para lo que quedó suelto.
 - **Silencio en el chat y resolutivo.** Ahí solo se contesta lo que la persona pide; lo demás se ve en la oficina. Vale para todos los hilos. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto del proyecto, con `message_thread`, una sola vez.
 - **Pocos proyectos grandes.** Una versión o entrega es un proyecto, y lo que trae son sus tareas grandes. **Ahora:** ordená los proyectos con `mover`.
+
+## 12 (1.12, 29/12/2026)
+
+- **Títulos cortos.** Cada tarea, proyecto y propuesta tiene un título de hasta 40 letras que dice de qué cosa. **Ahora:** poné `corto` a lo viejo (`corto T1.2 "..."`).
+- **Hora y tiempo.** Cada mini tarea muestra a qué hora se hizo y cuánto tardó. Sin dato, dice "sin dato".
+- **Una tarjeta por prueba.** Una ronda se ve como una tarjeta, con cuántas tareas, desde cuándo y qué controles. La lista de nombres se abre al tocar.
+- **Propuestas que se tocan.** Se prueban en celular, panel y computadora, con datos inventados. El programa frena textos encimados, cortados o botones muertos.
+- **Lo que está en marcha.** Arriba se cuenta lo hecho, lo que está en marcha y lo que falta, con el porqué.
+- **Se contesta ahí mismo.** Todo lo que espera a la persona trae sus botones, y las propuestas se abren adentro, con Cerrar, Aceptar, Cambiar algo y Rechazar. Lo que tenga que ser su propio artefacto lleva "Volver a la oficina". **Ahora:** a lo que esté esperando, ponele `--pregunta` o `--propuesta`; y las propuestas que hoy son un enlace, pasalas adentro con `mostrar P1 --dibujo`.
+- **Borradores y voz.** Lo escrito se guarda solo hasta mandarlo. Se puede dictar en Chrome y en la app de escritorio. **Ahora:** declará de nuevo las capacidades, con `dictation` (EMPEZAR.md, parte 4).
+- **Una versión por vez.** Lo que falta pasa a la siguiente con `pasar`. **Ahora:** juntá en una las versiones abiertas.
+- **Objetivo cumplido.** Con todo hecho, la oficina pregunta si se cumplió el objetivo. Se contesta con `cumplido --si` o `cumplido --falta`.
+- **Una sola oferta.** La oficina se ofrece una vez por tanda, con un mensaje de una frase y la oficina adjunta. **Ahora:** cambiá la regla de la memoria (`regla`) y mandala a los hilos abiertos con `message_thread`.
+- **Sin códigos.** Nunca T3.2 ni P1 a la vista: siempre el título corto. Entre paso y paso se mira si la persona mandó algo desde la oficina.
