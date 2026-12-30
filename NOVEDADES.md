@@ -185,6 +185,11 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Reglas aprendidas más cortas:** `turno` dice cuáles repiten lo mismo, cuáles son largas y cuáles nunca hicieron falta (`juntar`, `archivar`).
 - **Recuerda lo que rechazaste:** va en cada tarea parecida y se ve en Memoria.
 
+## 25 (2.13, 30/12/2026)
+
+- **El horario se lee en el celular.** Cada hora trabajada es un renglón de 60 minutos, la última arriba, con barras gruesas y el nombre de quién trabajó. Al tocar una barra, qué hizo y de qué hora a qué hora.
+- **Figura también lo que hizo otro hilo.** Si no se sabe cuándo empezó, se marca cuándo terminó. **Ahora:** al cerrar lo de otro hilo, decí cuánto llevó: `otrohilo T1.2 --listo "..." --prueba "..." --minutos 40`.
+
 ## 23 (2.11, 30/12/2026)
 
 - **Menos pruebas fallidas:** quien programa prueba cada punto y cuenta qué vio (`hecho ... --probe "1=...; 2=..."`) antes de la prueba grande. **Ahora:** pasales la regla nueva a los agentes que lances.
