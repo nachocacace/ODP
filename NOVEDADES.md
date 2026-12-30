@@ -178,6 +178,12 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 22 (2.10, 30/12/2026)
+
+- **El chat de la oficina contesta y arranca.** Al tocar Enviar o aceptar algo, la página dice "Recibido" al instante y despierta al Supervisor sola. Si no se pudo, lo dice ahí y deja el botón. La primera vez puede pedir un permiso. **Ahora:** contestá cada mensaje en una línea antes de repartir.
+- **Lo probado y subido se ve hecho,** aunque falte cerrar el proyecto. **Ahora:** lo que ya se probó y se subió se cierra con `publicado T1 --probado "qué se corrió y qué dio" --revisado "..."`. Lo que toca datos sigue pasando por Seguridad.
+- **Dictar en el celular:** el botón del micrófono abre el teclado y dice dónde tocar para hablar.
+
 ## 21 (2.9, 30/12/2026)
 
 - **Gasta menos al esperar:** tras tres despertadas sin nada para hacer, pasa a cada 4 horas; con trabajo, vuelve a cada hora.
