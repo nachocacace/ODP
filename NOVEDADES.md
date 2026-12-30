@@ -177,3 +177,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Dos tareas que cambian datos distintos** ya no se esperan.
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
+
+## 17 (2.5, 30/12/2026)
+
+- **No frena sola.** Si una tarea se traba o espera, sigue con la siguiente. Con ritmo seguido no cierra el turno si queda algo para empezar; si el turno se acaba, deja un aviso para seguir.
+- **Lo hecho se cierra.** Ves aparte lo que falta probar o cerrar de lo que falta hacer. **Ahora:** corré `turno` y cerrá junto lo que liste como hecho sin cerrar.
+- **Gasta menos.** Cada agente lee solo sus reglas, va uno nuevo por tarea y conviene un chat por versión. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto y lanzá los agentes con `reglas PUESTO`.
+- **Investigación y Control muestran** cuándo corrieron por última vez y cuánto gastaron en 14 días.
+- **Tus archivos en Proyectos:** PDF, videos e imágenes, por tema (`entregable`). Y el proyecto puede tener su imagen.
+- **Antes y Después** en las propuestas que cambian una pantalla aprobada.
+- **Se cuenta qué partes de la página se usan** (`uso`), para proponer mejoras. No se saca nada sin tu sí.
