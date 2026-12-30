@@ -178,6 +178,14 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Se dice por qué algo va en fila** y qué falta para que vaya junto.
 - **Lo que Investigación propuso sin que lo pidas** avisa arriba con un número. Análisis va en cuatro partes y tiene buscador.
 
+## 19 (2.7, 30/12/2026)
+
+- **El Supervisor, por dentro:** al tocarlo ves a quién le dio cada tarea, su plan (ahora, después, te espera) y cómo reparte.
+- **El Supervisor avisa** en su chat lo que terminó, lo que falló y lo que necesita, con un número. No gasta.
+
+- **Nadie libre con tareas para empezar:** cada paso lo avisa hasta que arranque, y el hilo principal reparte antes de seguir.
+- **Se actualiza sola** también en medio de un turno largo.
+
 ## 18 (2.6, 30/12/2026)
 
 - **Lo que pedís arranca solo.** El turno no cierra con pedidos sin tomar o tareas listas. **Ahora:** corré `turno` y empezá lo que liste.
