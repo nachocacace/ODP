@@ -130,3 +130,15 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Objetivo cumplido.** Con todo hecho, la oficina pregunta si se cumplió el objetivo. Se contesta con `cumplido --si` o `cumplido --falta`.
 - **Una sola oferta.** La oficina se ofrece una vez por tanda, con un mensaje de una frase y la oficina adjunta. **Ahora:** cambiá la regla de la memoria (`regla`) y mandala a los hilos abiertos con `message_thread`.
 - **Sin códigos.** Nunca T3.2 ni P1 a la vista: siempre el título corto. Entre paso y paso se mira si la persona mandó algo desde la oficina.
+
+## 13 (2.1, 30/12/2026)
+
+- **Cada dato en un solo lugar.** Hecho ahora está adentro de cada proyecto, y lo que no es de ninguno, en Sueltas. **Ahora:** mandale la regla nueva (`regla`) a cada hilo abierto, con `message_thread`, y cambiá la de la memoria.
+- **Árbol de a un proyecto,** con flechas, y filtro de pendientes o completos.
+- **Camino de cada tarea** y novedades por versión, contadas por lo que cambia para vos. **Ahora:** lo que se ve se cierra con `hecho ... --para-vos "..."`.
+- **Preguntar antes que dibujar.** Las elecciones traen un botón por opción, y «Otra cosa». **Ahora:** usá `--opciones "A: detalle; B: detalle" --recomiendo A`; desde otro hilo, `aparte.mjs preguntar`, que entra sola.
+- **Dibujar pide motivo.** **Ahora:** `mostrar` lleva `--cambian N` y `--por-que-dibujo "..."`.
+- **Corregir sin empezar de cero.** Cada dibujo queda como versión y se edita solo la parte que cambia.
+- **Cuánto cuesta dibujar.** **Ahora:** anotá `gasto P1 --modelo ... --tokens N` después de cada boceto y corrección.
+- **Tus palabras, tal cual.** Lo que decís llega al Supervisor como lo dijiste, y averiguar es de Investigación. **Ahora:** guardalo con `dicho "..."` o `pedir ... --dicho "..."`.
+- **Orden en los archivos.** Un solo artefacto, la oficina, y en el proyecto solo lo terminado. **Ahora:** corré `repaso-archivos`, mirá los artefactos y hacé una sola pregunta.
