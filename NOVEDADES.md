@@ -257,3 +257,10 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Tus archivos en Proyectos:** PDF, videos e imágenes, por tema (`entregable`). Y el proyecto puede tener su imagen.
 - **Antes y Después** en las propuestas que cambian una pantalla aprobada.
 - **Se cuenta qué partes de la página se usan** (`uso`), para proponer mejoras. No se saca nada sin tu sí.
+
+## 27 (2.15, 30/12/2026)
+
+- **Se ve al instante.** Apenas la persona manda una tarea, la oficina la muestra en marcha y la suma al círculo.
+- **Lo que hay que decidir va en Ahora**, como tarjeta con opciones. `contestar` no deja mandarlo como texto del chat.
+- **Código repetido:** se ofrece unirlo en Ahora, y cada cosa tiene su «¿Unir?». Con el sí, se crea solo el proyecto «Unir código repetido» (`codigo --unir todo`). Sin el sí no se toca nada.
+- **Avisa si no se actualiza.** Sin origen anotado, la oficina lo dice en Ahora y pide el enlace de GitHub. **Ahora:** si `turno` dice SIN ORIGEN, anotalo cuando la persona lo diga. No lo adivines.
