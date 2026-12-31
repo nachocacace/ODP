@@ -336,3 +336,8 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - Lo que entrega otro hilo también llega probado punto por punto (`otrohilo ... --probe "1=qué hizo y qué se vio"`), antes de la prueba grande.
 - Cada proyecto tiene a la vista «Resumen y mapa»: el orden con lo que lleva hecho, módulos, lógica, dependencias, dónde se usa, qué se decidió, errores aprendidos y qué falta. `nota` queda unida a su proyecto (`--en T1` si hay varios abiertos).
 - El puesto Seguridad mira cada skill (`skills seguridad NOMBRE`) y queda en su tarjeta y en la ficha del skill: cuándo, qué vio y qué manda afuera. Uno sumado por el proyecto no se abre sin eso; si cambia un archivo, se mira de nuevo.
+
+## 36 (3.4, 31/12/2026)
+
+- **Se actualiza antes de cada tarea:** al empezar una mira si hay versión nueva, la pone y arranca ya con ella. Entre pasos, cada 10 minutos. Arriba dice «Actualizando a la 3.5 en la próxima tarea» o «Actualización 3.5 disponible».
+- **El programa, por dentro:** pasó a Equipo. Cada parte lleva un nombre en criollo, qué hace, cómo lo hace, quién la usa, qué necesita y qué trabajos la cambiaron; los archivos quedan al final. Lo que nadie contó sale de los comentarios del código. Para contarla bien: `codigo --explica "src/caja" --nombre "Cobros" --hace "..." --logica "...; ..." --usan "...; ..."`.
