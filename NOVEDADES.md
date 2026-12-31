@@ -349,3 +349,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **El Supervisor delega:** `ahora` a su nombre es para repartir, revisar o contestar; buscar y programar van a su puesto. `delega` dice quién hizo qué hoy. Lo de otro hilo figura en su puesto, con tiempo y modelo: `otrohilo T1.2 --hilo NOMBRE --quien programador --modelo sonnet`.
 - **Análisis por período:** cada número es del día, la semana o el mes elegido. Los exámenes llevan su fecha y qué errores se encontraron y cuáles se escaparon: `examen ... --encontrados "a; b" --escapados "c" --cuando 2026-12-31`.
 - **Un dato, un solo lugar:** el título es la tarea, no el puesto; el resumen del proyecto no repite nada y el orden es un diagrama con hilos. Regla general en AGENTS.md, sección 6.
+
+## 38 (3.6, 31/12/2026)
+
+- **Un pedido arranca apenas llega:** el turno no se cierra con pedidos de la persona sin empezar si hay lugar. La libreta dice el comando que sigue.
+- **No queda dormida con tareas:** mientras haya algo a medias se deja un aviso de una sola vez, a los 10 minutos si avanza y más espaciado si no. Lo que quedó sin noticias se retoma o vuelve a pendiente. Al despertar también se actualiza. Una oficina ya dormida con una versión vieja no se entera sola: la frase para revivirla está en INSTALAR.md.
+- **Si el código cambia, se revisa de nuevo:** lo probado deja de valer si después cambia un archivo de esa tarea.
+- **Vueltas de control aparte:** mirar si hay algo no suma como trabajo del Supervisor.
+- **Análisis con fecha:** el gasto de IA cambia con el día, la semana y el mes. Lo que no tiene fecha va en un renglón aparte.
+- **La lógica, en un solo lugar:** Proyectos muestra solo tareas. En Equipo, «El programa, por dentro» junta partes y familias (item_flia) con su procedimiento, hilos, archivos y cuándo se usa, y un mapa compacto por proyecto.
+- **Nada escrito fijo:** puestos, modelos y horario salen de una sola fuente; el huso se cambia con `config --huso`. Regla en AGENTS.md: antes de escribir una lógica, buscar si ya existe.
