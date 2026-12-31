@@ -304,3 +304,10 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **No da siempre la razón:** si algo resta o está equivocado, lo dice antes de hacerlo, con el dato.
 - En el código por dentro, los hilos dicen «Lo usan:» y «Usa a:».
 - La propia oficina unió lo suyo: guardar un JSON, el enlace del informe y buscar por raíces están una sola vez.
+
+## 32 (2.20, 30/12/2026)
+
+- **Trae cinco skills nuevos, por eso esta versión pide un sí** antes de ponerse. Tres de afuera, elegidos por el dueño de la plantilla y revisados: Ponytail (código corto), Diagram Design (diagramas; recortado, sin programas ni letras de internet) y cuatro de Matt Pocock (preguntar, nombres, módulos y arquitectura). Dos propios: item-flia y proyect-maker. Ninguno manda nada afuera; origen y licencia en `skills/LICENCIAS.md`.
+- **Familias de tareas (item_flia).** Las que comparten lógica se escriben una vez: si cambia lo común, cambia para todas. La familia la decide quien coordina, no una coincidencia de palabras. Quien programa recibe qué se comparte y quién más lo usa, y al cerrar se actualiza un resumen de 3 a 5 renglones. Se ven en Proyectos. **Ahora:** `pedir` muestra las familias y `empezar` no arranca una tarea nueva sin la suya: `familia T1.2 --palabras "stock; restar; rotura" --en F1`. Al cerrar: `hecho ... --familia "qué hace; qué se comparte y en qué archivo; qué cuidar"`.
+- **Armador de proyectos (proyect-maker).** De la idea al reparto: una sola investigación con tope de gasto, si conviene o no, módulos, propuesta y, con el sí, tareas.
+- **Las propuestas de proyecto muestran siempre lo mismo:** qué ataca, qué soluciona, qué mejora, módulos, herramientas y gasto de IA, medido o estimado. **Ahora:** `propuesta --proyecto` pide `--ataca --soluciona --modulos --herramientas --gasto-ia --gasto-como`, además de lo de antes. Las que ya estaban no cambian.
