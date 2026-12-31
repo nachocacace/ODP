@@ -264,3 +264,9 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Lo que hay que decidir va en Ahora**, como tarjeta con opciones. `contestar` no deja mandarlo como texto del chat.
 - **Código repetido:** se ofrece unirlo en Ahora, y cada cosa tiene su «¿Unir?». Con el sí, se crea solo el proyecto «Unir código repetido» (`codigo --unir todo`). Sin el sí no se toca nada.
 - **Avisa si no se actualiza.** Sin origen anotado, la oficina lo dice en Ahora y pide el enlace de GitHub. **Ahora:** si `turno` dice SIN ORIGEN, anotalo cuando la persona lo diga. No lo adivines.
+
+## 28 (2.16, 30/12/2026)
+
+- **El horario, más angosto.** Una sola fila por puesto. Dentro de cada barra va el subproyecto (la tarea grande); al tocarla o pasar por encima, sus tareas con hora y duración. Lo que se hizo a la vez va en la misma barra, con «+1». **Ahora:** poné siempre `--tarea` con el nombre corto del subproyecto, por ejemplo "Supervisor".
+- **La bienvenida no vuelve** después de «Entendido», en ningún aparato.
+- **Lo que hace otro hilo ya no frena la actualización sola.**
