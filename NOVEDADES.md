@@ -291,3 +291,16 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Herramientas sale del proyecto,** no de un texto fijo. GitHub se reconoce solo. **Ahora:** lo demás que use el proyecto, con `herramienta "Nombre" --conectada "cómo se comprobó"`.
 - **Hasta tres en curso, contando lo de otros hilos,** y nunca dos sobre lo mismo. `otrohilo` lo exige igual que `empezar`. **Ahora:** si `turno` dice DEMASIADAS EN CURSO, dejá solo las que se están haciendo.
 - **Los usos de skills dicen desde cuándo se cuentan** y cuántos son de hoy. Lo que hace otro hilo también los anota: `otrohilo ... --skill "nombre"`.
+
+## 31 (2.19, 30/12/2026)
+
+- **El orden es Proyecto, Subproyecto, Módulo y tareas.** El módulo va con `--submodulo`. **Ahora:** si `turno` dice ORDENÁ, juntá las de la misma familia con `ordenar T6 --arbol "Pantallas > Ahora: T6.1,T6.7; Números: T6.3"`. No cambia nada de lo hecho.
+- **Cada subproyecto muestra su lógica en un diagrama:** sus módulos, cuánto tiene hecho cada uno y qué necesita qué. Sale de lo que cada tarea espera y de los archivos que toca (`--toca`), con el mapa del código. Tocar un cuadro abre su módulo.
+- **Repetido es lo que hace lo mismo, no lo que se llama igual.** Se compara lo de adentro; `codigo --repetido` dice también cuáles comparten el nombre y no se unen.
+- **Tiempo trabajado, sumado,** en Análisis, en lugar del horario del día. Una línea por área que sube mientras trabaja y queda plana mientras está quieta; al tocar un área, sus agentes. Por día, semana o mes. Cada día queda sumado, así los meses no se pierden.
+- **Enviar ya no abre el chat de Claude al costado.** El mensaje, un Aceptar o una opción quedan guardados y se leen en la próxima vuelta. Si no puede esperar, **Urgente**: avisa en el momento, y eso sí abre el chat. **Ahora:** lo del buzón puede llegar sin comentario; leelo al empezar cada turno y en cada `despierta`.
+- **Las salas:** las horas del eje caen justo sobre las barras y no se parten. Cada puesto dice cuántas tareas hizo sin que se sepa cuánto llevaron; Análisis también. **Ahora:** `otrohilo --listo` pide `--minutos` (y `--control` si se probó ahí), para que el tiempo no salga de menos.
+- **Investigación sigue el ritmo:** cada 10 tareas cerradas, `turno` pide una búsqueda de qué mejorar, aunque no hayan pasado las horas.
+- **No da siempre la razón:** si algo resta o está equivocado, lo dice antes de hacerlo, con el dato.
+- En el código por dentro, los hilos dicen «Lo usan:» y «Usa a:».
+- La propia oficina unió lo suyo: guardar un JSON, el enlace del informe y buscar por raíces están una sola vez.
