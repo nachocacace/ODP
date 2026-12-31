@@ -270,3 +270,13 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **El horario, más angosto.** Una sola fila por puesto. Dentro de cada barra va el subproyecto (la tarea grande); al tocarla o pasar por encima, sus tareas con hora y duración. Lo que se hizo a la vez va en la misma barra, con «+1». **Ahora:** poné siempre `--tarea` con el nombre corto del subproyecto, por ejemplo "Supervisor".
 - **La bienvenida no vuelve** después de «Entendido», en ningún aparato.
 - **Lo que hace otro hilo ya no frena la actualización sola.**
+
+## 29 (2.17, 30/12/2026)
+
+- **El Supervisor encara cada pedido antes de repartir** (`encarar M3`): qué entendió, dónde va, qué falta averiguar, qué cuidar y si cambia lo pedido. Un pedido largo lo ordena primero Haiku, entero. Se ve en su sala: ya no aparece vacía mientras arma el plan.
+- **Si queda como lo pidió, arranca. Si lo cambia, lo presenta** y no se programa hasta el sí.
+- **Un proyecto se propone con números:** investigado antes, para qué sirve, cuánto ahorra (medido o estimado) y un gráfico. Una decisión va como pregunta con botones, sin «Ver propuesta».
+- **La pestaña Ahora se lee de arriba abajo:** lo que espera respuesta, lo que está en curso, lo trabado y lo pendiente. Lo aceptado sin empezar va con los pendientes de Proyectos.
+- **Lo trabado no se queda quieto:** `turno` pide mirar si ya está hecho, reintentar hasta dos veces y, si no sale, le pregunta a la persona en Ahora con la razón entera.
+- **El código, por dentro:** dos colores (lo que usa y lo que la usa) y qué hace cada parte (`codigo --explica`).
+- **Ahora:** lo que hace otro hilo se anota igual (`pedir` y `otrohilo`), así el plan y el círculo no quedan vacíos.
