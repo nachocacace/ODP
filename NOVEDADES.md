@@ -365,3 +365,14 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Cuándo se midió el gasto:** Análisis, Gasto, dice la última vez, también cuando el período está vacío.
 - **Control diario del consumo:** una vez por día Investigación mira en qué se gastó y si algo puede gastar menos. Se ve en Análisis, Gasto; si hay un cambio que ahorra, llega como pregunta. Si Opus pasa el 40 % del costo de un chat, aparece un aviso.
 - **El programa, por dentro, en todos los proyectos:** el mapa se pide con cualquier tarea de programar o repositorio anotado, y Equipo dice si falta. Un proyecto sin código lo cierra con `codigo --no-hay`.
+
+## 40 (3.8, 31/12/2026)
+
+- **Seguridad de noche, una sola vez:** corre al terminar la última tarea; de noche (22 a 7, hora de la persona) no hay controles sueltos. De día sigue igual.
+- **Lo trabado vuelve solo:** una tarea sin noticias ya no figura «Trabajando»; se avisa y vuelve a la cola. Se revisa en el próximo comando de la oficina.
+- **Ponytail en todo lo que se programa:** también en tareas sin lógica, y el otro hilo no cierra sin decir qué usó.
+- **Cada área muestra lo programado.**
+- **Equipo con diagramas:** cada parte abre con Recibe, Hace y Pasa a. «El programa, por dentro» se minimiza y queda así.
+- **Botón «Descargar última versión»:** aparece en Ahora cuando una versión espera tu sí; si trae un skill, lo nombra ahí. La oficina lo aplica en su próximo turno.
+- **Cuánto trabajo queda:** en Análisis, Tiempos, con el promedio por tipo de tarea.
+- **El Supervisor pasa a Sonnet:** coordinar no necesita Opus.
