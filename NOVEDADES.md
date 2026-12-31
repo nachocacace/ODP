@@ -319,3 +319,12 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **El gráfico de tiempo dice qué mide cada lado:** «Horas acumuladas» y «Hora», con números más grandes para el celular.
 - **Investigación trabaja más seguido:** con ritmo seguido, hasta 8 por día, o 4 si se eligió ahorrar, cada una con tope de gasto. El número se cambia en Configuración, o con `config --investigaciones 8 --si "lo que dijo"`.
 - **Los minutos de Investigación se anotan.** Antes una búsqueda anotada recién al final figuraba con un minuto o ninguno. **Ahora:** `investigacion` e `investigado` piden `--minutos`, salvo que ya se estuviera midiendo. Las de estos días que llevaron más, si se sabe cuánto: `investigacion I3 --minutos 6`.
+
+## 34 (3.2, 31/12/2026)
+
+- **La tarjeta de cada puesto muestra sus skills de verdad:** los que tiene asignados y cuántas veces usó cada uno. Antes era una lista escrita a mano en la página, que no cambiaba nunca, aunque hubiera skills nuevos. En Equipo, cada skill dice quién lo usa, cuándo, qué necesita y si falta instalarlo.
+- **Los skills de quien coordina e investiga ahora se piden:** `proyect-maker` antes de proponer un proyecto, `item-flia` al abrir una familia, `feature-dev` al planear y al investigar el código. Una vez por día alcanza. **Ahora:** si un comando lo pide, `abrir NOMBRE --quien supervisor`, seguirlo y repetir; si no hacía falta, `--sin-skill "nombre: por qué"`.
+- **Lo que hace otro hilo también cuenta.** **Ahora:** `otrohilo --listo` pide `--skill` con los que ese hilo usó, y `--sin-skill` para los que no. Solo lo que pasó de verdad.
+- **Investigación estudia los skills.** Los recién sumados, y los que nadie usa después de varias tareas: qué aportan a este proyecto, a qué puesto le sirven y qué necesitan. **Ahora:** `skills estudiar NOMBRE --sirve "..." --aporta "a; b" --a "programador: cuándo" --minutos 4`. Desde ahí cambia la tarjeta de ese puesto.
+- **Resumen y mapa mental de cada proyecto,** al abrirlo en Proyectos: para qué es, qué hace, cómo funciona, qué se investigó y decidió, con qué se hizo y qué falta. Se abre tocando cada rama.
+- **Los skills propios muestran su lógica** en un mapa, en Equipo: item-flia, proyect-maker, interfaces, cuidar-datos y los que sume el proyecto. Sale de su propio texto, así que cambia si el skill cambia.
