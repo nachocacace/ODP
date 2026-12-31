@@ -280,3 +280,14 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Lo trabado no se queda quieto:** `turno` pide mirar si ya está hecho, reintentar hasta dos veces y, si no sale, le pregunta a la persona en Ahora con la razón entera.
 - **El código, por dentro:** dos colores (lo que usa y lo que la usa) y qué hace cada parte (`codigo --explica`).
 - **Ahora:** lo que hace otro hilo se anota igual (`pedir` y `otrohilo`), así el plan y el círculo no quedan vacíos.
+
+## 30 (2.18, 30/12/2026)
+
+- **Se ve en qué parte va lo que se programa.** Ahora muestra cada tarea en marcha con lo que está haciendo («Armar el título»), una barra por partes y hace cuánto empezó; al tocarla, las partes anteriores y lo que llevó cada una. **Ahora:** quien programa corre `avance T1.2 --parte "..." --va 2 --de 5` al pasar de parte, también desde otro hilo. El Supervisor deja corriendo `avances --espera`, que avisa cada diez minutos si hay algo nuevo para mandar al dibujo.
+- **Ahora suma** lo que falta verificar y las investigaciones del último día.
+- **Lo publicado ya no marca «0 de N».** Una tarea con «publicado» escrito a mano como estado se corrige sola al leer la libreta.
+- **Uso de IA con rótulos:** qué parte del costo y cuántos tokens de cada modelo, por separado. `numeros` vuelve a sumar todo, e Inspección no puede dar por bien una ronda si algo no cierra.
+- **Cada sala muestra el día** y cuándo trabajó cada puesto, sin decir en qué. Se pasa de día con las flechas.
+- **Herramientas sale del proyecto,** no de un texto fijo. GitHub se reconoce solo. **Ahora:** lo demás que use el proyecto, con `herramienta "Nombre" --conectada "cómo se comprobó"`.
+- **Hasta tres en curso, contando lo de otros hilos,** y nunca dos sobre lo mismo. `otrohilo` lo exige igual que `empezar`. **Ahora:** si `turno` dice DEMASIADAS EN CURSO, dejá solo las que se están haciendo.
+- **Los usos de skills dicen desde cuándo se cuentan** y cuántos son de hoy. Lo que hace otro hilo también los anota: `otrohilo ... --skill "nombre"`.
