@@ -359,3 +359,9 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Análisis con fecha:** el gasto de IA cambia con el día, la semana y el mes. Lo que no tiene fecha va en un renglón aparte.
 - **La lógica, en un solo lugar:** Proyectos muestra solo tareas. En Equipo, «El programa, por dentro» junta partes y familias (item_flia) con su procedimiento, hilos, archivos y cuándo se usa, y un mapa compacto por proyecto.
 - **Nada escrito fijo:** puestos, modelos y horario salen de una sola fuente; el huso se cambia con `config --huso`. Regla en AGENTS.md: antes de escribir una lógica, buscar si ya existe.
+
+## 39 (3.7, 31/12/2026)
+
+- **Cuándo se midió el gasto:** Análisis, Gasto, dice la última vez, también cuando el período está vacío.
+- **Control diario del consumo:** una vez por día Investigación mira en qué se gastó y si algo puede gastar menos. Se ve en Análisis, Gasto; si hay un cambio que ahorra, llega como pregunta. Si Opus pasa el 40 % del costo de un chat, aparece un aviso.
+- **El programa, por dentro, en todos los proyectos:** el mapa se pide con cualquier tarea de programar o repositorio anotado, y Equipo dice si falta. Un proyecto sin código lo cierra con `codigo --no-hay`.
