@@ -376,3 +376,12 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Botón «Descargar última versión»:** aparece en Ahora cuando una versión espera tu sí; si trae un skill, lo nombra ahí. La oficina lo aplica en su próximo turno.
 - **Cuánto trabajo queda:** en Análisis, Tiempos, con el promedio por tipo de tarea.
 - **El Supervisor pasa a Sonnet:** coordinar no necesita Opus.
+
+## 41 (3.9, 31/12/2026)
+
+- **Skills obligatorios cuando tocan:** el paso no se cierra sin abrirlos; una excusa ya no alcanza. Si uno está apagado, cambiado o no abre, avisa y no traba.
+- **Ahorrar de verdad:** con solo elegirlo, 1 tarea a la vez, 2 investigaciones por día, despertador cada 4 horas, sin buscar mejoras y Supervisor en Sonnet. Al volver a normal vuelve todo, menos lo fijado a mano.
+- **Menos lectura al empezar:** un mapa que se lee siempre y fichas que se abren cuando tocan. Haiku lee el material largo que cambia; las reglas se leen originales.
+- **Investigar siempre:** la primera tarea de un trabajo no cierra sin investigarlo, y sin tareas primero se busca: si algo sirve se sigue, si no se frena. Ahorrando no.
+- **Actualizaciones firmadas:** con la clave puesta, una versión sin firma o con otra firma no entra. Hasta que la persona cree su clave, todo sigue como antes.
+- **Buzón:** un pedido que nombra un tipo de clave ya no se toma como si trajera una.
