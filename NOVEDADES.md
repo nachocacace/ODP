@@ -341,3 +341,11 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 
 - **Se actualiza antes de cada tarea:** al empezar una mira si hay versión nueva, la pone y arranca ya con ella. Entre pasos, cada 10 minutos. Arriba dice «Actualizando a la 3.5 en la próxima tarea» o «Actualización 3.5 disponible».
 - **El programa, por dentro:** pasó a Equipo. Cada parte lleva un nombre en criollo, qué hace, cómo lo hace, quién la usa, qué necesita y qué trabajos la cambiaron; los archivos quedan al final. Lo que nadie contó sale de los comentarios del código. Para contarla bien: `codigo --explica "src/caja" --nombre "Cobros" --hace "..." --logica "...; ..." --usan "...; ..."`.
+
+## 37 (3.5, 31/12/2026)
+
+- **Lo escrito no se pierde:** el texto y las fotos sin mandar vuelven solos si la página se recarga. La foto se ve junto al texto antes de enviar. El dictado dice cómo hacerlo en cada aparato.
+- **Todo pedido queda asentado:** lo que la persona manda entra solo como pendiente y va primero. Sale con `pedir --dicho M4`, o con `dicho M4 --visto --porque "..."` si no hacía falta nada.
+- **El Supervisor delega:** `ahora` a su nombre es para repartir, revisar o contestar; buscar y programar van a su puesto. `delega` dice quién hizo qué hoy. Lo de otro hilo figura en su puesto, con tiempo y modelo: `otrohilo T1.2 --hilo NOMBRE --quien programador --modelo sonnet`.
+- **Análisis por período:** cada número es del día, la semana o el mes elegido. Los exámenes llevan su fecha y qué errores se encontraron y cuáles se escaparon: `examen ... --encontrados "a; b" --escapados "c" --cuando 2026-12-31`.
+- **Un dato, un solo lugar:** el título es la tarea, no el puesto; el resumen del proyecto no repite nada y el orden es un diagrama con hilos. Regla general en AGENTS.md, sección 6.
