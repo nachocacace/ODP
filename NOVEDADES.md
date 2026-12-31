@@ -328,3 +328,11 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **Investigación estudia los skills.** Los recién sumados, y los que nadie usa después de varias tareas: qué aportan a este proyecto, a qué puesto le sirven y qué necesitan. **Ahora:** `skills estudiar NOMBRE --sirve "..." --aporta "a; b" --a "programador: cuándo" --minutos 4`. Desde ahí cambia la tarjeta de ese puesto.
 - **Resumen y mapa mental de cada proyecto,** al abrirlo en Proyectos: para qué es, qué hace, cómo funciona, qué se investigó y decidió, con qué se hizo y qué falta. Se abre tocando cada rama.
 - **Los skills propios muestran su lógica** en un mapa, en Equipo: item-flia, proyect-maker, interfaces, cuidar-datos y los que sume el proyecto. Sale de su propio texto, así que cambia si el skill cambia.
+
+## 35 (3.3, 31/12/2026)
+
+- «Faltan» cuenta también las ideas aceptadas que nadie empezó, y la libreta manda a empezarlas en cada vuelta. Si una ya quedó resuelta: `propuesta P7 hecha --quedo "qué se hizo y cómo se ve que anda"`.
+- El mismo rechazo repetido en un minuto cuenta una vez: antes, un paso repetido en ráfaga parecía un problema grande.
+- Lo que entrega otro hilo también llega probado punto por punto (`otrohilo ... --probe "1=qué hizo y qué se vio"`), antes de la prueba grande.
+- Cada proyecto tiene a la vista «Resumen y mapa»: el orden con lo que lleva hecho, módulos, lógica, dependencias, dónde se usa, qué se decidió, errores aprendidos y qué falta. `nota` queda unida a su proyecto (`--en T1` si hay varios abiertos).
+- El puesto Seguridad mira cada skill (`skills seguridad NOMBRE`) y queda en su tarjeta y en la ficha del skill: cuándo, qué vio y qué manda afuera. Uno sumado por el proyecto no se abre sin eso; si cambia un archivo, se mira de nuevo.
