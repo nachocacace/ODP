@@ -190,6 +190,12 @@ Cada mejora lleva un número. Al actualizar una copia, el supervisor recibe solo
 - **El horario se lee en el celular.** Cada hora trabajada es un renglón de 60 minutos, la última arriba, con barras gruesas y el nombre de quién trabajó. Al tocar una barra, qué hizo y de qué hora a qué hora.
 - **Figura también lo que hizo otro hilo.** Si no se sabe cuándo empezó, se marca cuándo terminó. **Ahora:** al cerrar lo de otro hilo, decí cuánto llevó: `otrohilo T1.2 --listo "..." --prueba "..." --minutos 40`.
 
+## 26 (2.14, 30/12/2026)
+
+- **Vuelve el círculo del día,** arriba de todo al abrir: hechas hoy, en curso y faltan.
+- **El horario, como tabla:** una fila por puesto, siempre a la vista, y las horas se deslizan de costado. Cada barra lleva escrita su hora, cuánto duró y la tarea. En la computadora, "Ver a todo el ancho".
+- **Investigación trabaja más.** Con ritmo seguido arranca sola cuando hay lugar: hasta 4 veces por día, o 2 si se eligió ahorrar, con tope de gasto. Cada vez mira algo distinto. Con tres propuestas sin contestar no suma otra. **Ahora:** cuando `turno` diga INVESTIGACIÓN, lanzala en segundo plano y seguí con lo tuyo.
+
 ## 23 (2.11, 30/12/2026)
 
 - **Menos pruebas fallidas:** quien programa prueba cada punto y cuenta qué vio (`hecho ... --probe "1=...; 2=..."`) antes de la prueba grande. **Ahora:** pasales la regla nueva a los agentes que lances.
